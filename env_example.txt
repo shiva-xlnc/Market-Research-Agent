@@ -1,0 +1,13 @@
+# API Keys - Choose one AI provider (Groq is free!)
+GROQ_API_KEY=your_groq_api_key_here
+# OPENAI_API_KEY=your_openai_api_key_here  # Alternative to Groq
+SERPAPI_KEY=your_serpapi_key_here
+
+# AI Provider Selection (optional - auto-detects if not set)
+AI_PROVIDER=groq  # Options: "groq" (free) or "openai"
+
+# Email Configuration (Optional - for automated email delivery)
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+EMAIL_ADDRESS=your_email@gmail.com
+EMAIL_PASSWORD=your_app_password_here
